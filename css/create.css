@@ -1,0 +1,215 @@
+
+    .create-layout {
+      display: grid;
+      grid-template-columns: 1fr 320px;
+      gap: 24px;
+    }
+
+    .create-form-card {
+      background: var(--bg-card);
+      border-radius: var(--radius);
+      padding: 28px;
+      box-shadow: var(--shadow);
+    }
+
+    .form-row-2 {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 16px;
+    }
+
+    .form-actions {
+      display: flex;
+      gap: 12px;
+      align-items: center;
+      margin-top: 8px;
+    }
+
+    /* AI Guidance sidebar */
+    .ai-guidance-card {
+      background: var(--bg-card);
+      border-radius: var(--radius);
+      padding: 24px;
+      box-shadow: var(--shadow);
+      height: fit-content;
+      position: sticky;
+      top: 90px;
+    }
+
+    .guidance-label {
+      font-family: Arial, Helvetica, sans-serif;
+      font-size: 11px;
+      font-weight: 600;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--teal);
+      margin-bottom: 12px;
+    }
+
+    .guidance-title {
+      font-family: Arial, Helvetica, sans-serif;
+      font-weight: 800;
+      font-size: 22px;
+      margin-bottom: 20px;
+    }
+
+    .guidance-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      padding: 12px 0;
+      border-bottom: 1px solid var(--border);
+      font-size: 14px;
+      gap: 12px;
+    }
+    .guidance-row:last-child { border-bottom: none; }
+
+    .guidance-row-label {
+      color: var(--text-muted);
+      min-width: 100px;
+      flex-shrink: 0;
+    }
+
+    .guidance-row-val {
+      font-weight: 600;
+      text-align: right;
+    }
+
+    .guidance-row-val.muted {
+      font-weight: 400;
+      color: var(--text-muted);
+    }
+
+    .guidance-row-val.soft {
+      font-weight: 500;
+      color: var(--text-muted);
+    }
+
+    /* ─────────────────────────
+       RESPONSIVE - TABLETS
+    ───────────────────────── */
+    @media (max-width: 1024px) {
+      .create-layout {
+        grid-template-columns: 1fr 280px;
+        gap: 16px;
+      }
+
+      .create-form-card {
+        padding: 20px;
+      }
+
+      .ai-guidance-card {
+        padding: 16px;
+      }
+
+      .guidance-title {
+        font-size: 18px;
+        margin-bottom: 16px;
+      }
+
+      .form-row-2 {
+        gap: 12px;
+      }
+    }
+
+    /* ─────────────────────────
+       RESPONSIVE - MOBILE
+    ───────────────────────── */
+    @media (max-width: 768px) {
+      .create-layout {
+        grid-template-columns: 1fr;
+        gap: 16px;
+      }
+
+      .create-form-card {
+        padding: 16px;
+      }
+
+      .ai-guidance-card {
+        position: static;
+        padding: 16px;
+        height: auto;
+      }
+
+      .guidance-label {
+        font-size: 10px;
+        margin-bottom: 10px;
+      }
+
+      .guidance-title {
+        font-size: 16px;
+        margin-bottom: 14px;
+      }
+
+      .guidance-row {
+        font-size: 13px;
+        padding: 10px 0;
+      }
+
+      .guidance-row-label {
+        min-width: 80px;
+      }
+
+      .form-row-2 {
+        grid-template-columns: 1fr;
+        gap: 12px;
+      }
+
+      .form-actions {
+        gap: 10px;
+        flex-wrap: wrap;
+      }
+
+      .form-actions .btn {
+        flex: 1;
+        min-width: 100px;
+      }
+    }
+
+    /* ─────────────────────────
+       RESPONSIVE - SMALL MOBILE
+    ───────────────────────── */
+    @media (max-width: 480px) {
+      .create-form-card {
+        padding: 12px;
+      }
+
+      .ai-guidance-card {
+        padding: 12px;
+      }
+
+      .guidance-label {
+        font-size: 9px;
+      }
+
+      .guidance-title {
+        font-size: 14px;
+        margin-bottom: 12px;
+      }
+
+      .guidance-row {
+        font-size: 12px;
+        padding: 8px 0;
+        flex-direction: column;
+        align-items: flex-start;
+      }
+
+      .guidance-row-label {
+        min-width: auto;
+      }
+
+      .guidance-row-val {
+        text-align: left;
+      }
+
+      .form-actions {
+        flex-direction: column;
+        gap: 8px;
+      }
+
+      .form-actions .btn {
+        width: 100%;
+        font-size: 12px;
+      }
+    }
+  

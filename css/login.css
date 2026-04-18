@@ -1,0 +1,258 @@
+
+    .login-wrap {
+      max-width: 900px;
+      margin: 0 auto;
+      padding: 80px 40px;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 24px;
+      align-items: stretch;
+    }
+
+    /* Left dark panel */
+    .login-left {
+      background: var(--dark);
+      border-radius: var(--radius);
+      padding: 40px;
+      color: white;
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+    }
+
+    .login-access-eyebrow {
+      font-family: Arial, Helvetica, sans-serif;
+      font-size: 11px;
+      font-weight: 600;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: rgba(255,255,255,0.4);
+    }
+
+    .login-left-title {
+      font-family: Arial, Helvetica, sans-serif;
+      font-weight: 800;
+      font-size: 32px;
+      line-height: 1.15;
+    }
+
+    .login-left-sub {
+      color: rgba(255,255,255,0.55);
+      font-size: 14px;
+      line-height: 1.6;
+    }
+
+    .login-bullets {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      margin-top: 8px;
+    }
+
+    .login-bullets li {
+      color: rgba(255,255,255,0.65);
+      font-size: 13px;
+      display: flex;
+      gap: 10px;
+      align-items: flex-start;
+    }
+
+    .login-bullets li::before {
+      content: '•';
+      color: #2a9d7f;
+      font-size: 16px;
+      line-height: 1.3;
+      flex-shrink: 0;
+    }
+
+    /* Right white panel */
+    .login-right {
+      background: white;
+      border-radius: var(--radius);
+      padding: 40px;
+      box-shadow: var(--shadow-md);
+    }
+
+    .login-right-eyebrow {
+      font-family: Arial, Helvetica, sans-serif;
+      font-size: 11px;
+      font-weight: 600;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--teal);
+      margin-bottom: 12px;
+    }
+
+    .login-right-title {
+      font-family: Arial, Helvetica, sans-serif;
+      font-weight: 800;
+      font-size: 26px;
+      line-height: 1.2;
+      margin-bottom: 28px;
+    }
+
+    .email-row {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 14px;
+      margin-bottom: 0;
+    }
+
+    /* ─────────────────────────
+       RESPONSIVE - TABLETS
+    ───────────────────────── */
+    @media (max-width: 1024px) {
+      .login-wrap {
+        padding: 40px 24px;
+        grid-template-columns: 1fr;
+        gap: 20px;
+      }
+
+      .login-left {
+        padding: 30px;
+      }
+
+      .login-left-title {
+        font-size: 26px;
+      }
+
+      .login-right {
+        padding: 30px;
+      }
+
+      .login-right-title {
+        font-size: 20px;
+        margin-bottom: 20px;
+      }
+
+      .email-row {
+        gap: 12px;
+      }
+    }
+
+    /* ─────────────────────────
+       RESPONSIVE - MOBILE
+    ───────────────────────── */
+    @media (max-width: 768px) {
+      .login-wrap {
+        padding: 30px 16px;
+        gap: 16px;
+      }
+
+      .login-left {
+        padding: 20px;
+        gap: 16px;
+      }
+
+      .login-access-eyebrow {
+        font-size: 10px;
+      }
+
+      .login-left-title {
+        font-size: 20px;
+        line-height: 1.2;
+      }
+
+      .login-left-sub {
+        font-size: 13px;
+        line-height: 1.5;
+      }
+
+      .login-bullets {
+        gap: 8px;
+        margin-top: 6px;
+      }
+
+      .login-bullets li {
+        font-size: 12px;
+      }
+
+      .login-right {
+        padding: 20px;
+      }
+
+      .login-right-eyebrow {
+        font-size: 10px;
+        margin-bottom: 10px;
+      }
+
+      .login-right-title {
+        font-size: 18px;
+        margin-bottom: 18px;
+      }
+
+      .email-row {
+        grid-template-columns: 1fr;
+        gap: 12px;
+      }
+
+      input, textarea, select {
+        font-size: 16px;
+      }
+    }
+
+    /* ─────────────────────────
+       RESPONSIVE - SMALL MOBILE
+    ───────────────────────── */
+    @media (max-width: 480px) {
+      .login-wrap {
+        padding: 20px 12px;
+      }
+
+      .login-left {
+        padding: 16px;
+        gap: 12px;
+      }
+
+      .login-access-eyebrow {
+        font-size: 9px;
+      }
+
+      .login-left-title {
+        font-size: 18px;
+      }
+
+      .login-left-sub {
+        font-size: 12px;
+      }
+
+      .login-bullets {
+        gap: 6px;
+        margin-top: 4px;
+      }
+
+      .login-bullets li {
+        font-size: 11px;
+        gap: 8px;
+      }
+
+      .login-right {
+        padding: 16px;
+      }
+
+      .login-right-eyebrow {
+        font-size: 9px;
+        margin-bottom: 8px;
+      }
+
+      .login-right-title {
+        font-size: 16px;
+        margin-bottom: 14px;
+      }
+
+      .email-row {
+        gap: 10px;
+      }
+
+      input, textarea, select {
+        font-size: 16px;
+        padding: 10px;
+      }
+
+      .btn {
+        padding: 10px;
+        font-size: 12px;
+      }
+    }
+  

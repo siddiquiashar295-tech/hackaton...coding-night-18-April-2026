@@ -1,0 +1,180 @@
+
+    .messages-layout {
+      display: grid;
+      grid-template-columns: 1fr 360px;
+      gap: 24px;
+    }
+
+    .messages-card {
+      background: var(--bg-card);
+      border-radius: var(--radius);
+      padding: 24px;
+      box-shadow: var(--shadow);
+    }
+
+    .messages-card-label {
+      font-family: Arial, Helvetica, sans-serif;
+      font-size: 11px;
+      font-weight: 600;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--text-muted);
+      margin-bottom: 16px;
+    }
+
+    .messages-card-title {
+      font-family: Arial, Helvetica, sans-serif;
+      font-weight: 800;
+      font-size: 26px;
+      margin-bottom: 20px;
+    }
+
+    .send-card-title {
+      font-family: Arial, Helvetica, sans-serif;
+      font-weight: 800;
+      font-size: 22px;
+      margin-bottom: 20px;
+    }
+
+    .message-thread {
+      display: flex;
+      gap: 12px;
+      align-items: flex-start;
+      padding: 16px 0;
+      border-bottom: 1px solid var(--border);
+    }
+    .message-thread:last-child { border-bottom: none; }
+
+    .message-body  { flex: 1; }
+    .message-from  { font-weight: 600; font-size: 14px; margin-bottom: 6px; }
+    .message-text  { font-size: 13px; color: var(--text-muted); line-height: 1.5; }
+
+    .message-time {
+      background: var(--tag-bg);
+      border-radius: 20px;
+      padding: 4px 12px;
+      font-size: 11px;
+      color: var(--text-muted);
+      font-weight: 500;
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+
+    /* ─────────────────────────
+       RESPONSIVE - TABLETS
+    ───────────────────────── */
+    @media (max-width: 1024px) {
+      .messages-layout {
+        grid-template-columns: 1fr 300px;
+        gap: 16px;
+      }
+
+      .messages-card {
+        padding: 16px;
+      }
+
+      .messages-card-title {
+        font-size: 20px;
+        margin-bottom: 16px;
+      }
+
+      .send-card-title {
+        font-size: 18px;
+        margin-bottom: 16px;
+      }
+    }
+
+    /* ─────────────────────────
+       RESPONSIVE - MOBILE
+    ───────────────────────── */
+    @media (max-width: 768px) {
+      .messages-layout {
+        grid-template-columns: 1fr;
+        gap: 16px;
+      }
+
+      .messages-card {
+        padding: 16px;
+      }
+
+      .messages-card-label {
+        font-size: 10px;
+        margin-bottom: 12px;
+      }
+
+      .messages-card-title {
+        font-size: 18px;
+        margin-bottom: 14px;
+      }
+
+      .send-card-title {
+        font-size: 16px;
+        margin-bottom: 14px;
+      }
+
+      .message-thread {
+        padding: 12px 0;
+        gap: 10px;
+      }
+
+      .message-from {
+        font-size: 13px;
+        margin-bottom: 4px;
+      }
+
+      .message-text {
+        font-size: 12px;
+      }
+
+      .message-time {
+        font-size: 10px;
+        padding: 3px 10px;
+      }
+    }
+
+    /* ─────────────────────────
+       RESPONSIVE - SMALL MOBILE
+    ───────────────────────── */
+    @media (max-width: 480px) {
+      .messages-card {
+        padding: 12px;
+      }
+
+      .messages-card-label {
+        font-size: 9px;
+        margin-bottom: 10px;
+      }
+
+      .messages-card-title {
+        font-size: 16px;
+        margin-bottom: 12px;
+      }
+
+      .send-card-title {
+        font-size: 14px;
+        margin-bottom: 12px;
+      }
+
+      .message-thread {
+        padding: 10px 0;
+        gap: 8px;
+      }
+
+      .message-from {
+        font-size: 12px;
+      }
+
+      .message-text {
+        font-size: 11px;
+      }
+
+      .message-time {
+        font-size: 9px;
+        padding: 2px 8px;
+      }
+
+      input, textarea {
+        font-size: 16px;
+      }
+    }
+  

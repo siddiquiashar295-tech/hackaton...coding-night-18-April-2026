@@ -1,0 +1,65 @@
+
+    .notif-card {
+      background: var(--bg-card);
+      border-radius: var(--radius);
+      padding: 24px;
+      box-shadow: var(--shadow);
+    }
+
+    /* ─────────────────────────
+       RESPONSIVE - TABLETS
+    ───────────────────────── */
+    @media (max-width: 1024px) {
+      .notif-card {
+        padding: 16px;
+      }
+    }
+
+    /* ─────────────────────────
+       RESPONSIVE - MOBILE
+    ───────────────────────── */
+    @media (max-width: 768px) {
+      .notif-card {
+        padding: 16px;
+      }
+
+      .notif-item {
+        padding: 12px 0;
+        gap: 10px;
+      }
+
+      .notif-text {
+        font-size: 13px;
+      }
+
+      .notif-time {
+        font-size: 11px;
+      }
+    }
+
+    /* ─────────────────────────
+       RESPONSIVE - SMALL MOBILE
+    ───────────────────────── */
+    @media (max-width: 480px) {
+      .notif-card {
+        padding: 12px;
+      }
+
+      .notif-item {
+        padding: 10px 0;
+        gap: 8px;
+      }
+
+      .notif-dot {
+        margin-top: 3px;
+      }
+
+      .notif-text {
+        font-size: 12px;
+      }
+
+      .notif-time {
+        font-size: 10px;
+      }
+    }
+  

@@ -1,0 +1,273 @@
+ 
+    .detail-layout {
+      display: grid;
+      grid-template-columns: 1fr 300px;
+      gap: 24px;
+    }
+
+    .detail-left  { display: flex; flex-direction: column; gap: 20px; }
+    .detail-right { display: flex; flex-direction: column; gap: 20px; }
+
+    .detail-card {
+      background: var(--bg-card);
+      border-radius: var(--radius);
+      padding: 24px;
+      box-shadow: var(--shadow);
+    }
+
+    .detail-card-label {
+      font-family: Arial, Helvetica, sans-serif;
+      font-size: 11px;
+      font-weight: 600;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--text-muted);
+      margin-bottom: 16px;
+    }
+
+    .ai-summary-header {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      margin-bottom: 14px;
+    }
+
+    .ai-logo {
+      width: 32px; height: 32px;
+      background: var(--teal);
+      border-radius: 8px;
+      display: flex; align-items: center; justify-content: center;
+      color: white;
+      font-weight: 800;
+      font-size: 13px;
+      font-family: Arial, Helvetica, sans-serif;
+    }
+
+    .ai-name     { font-weight: 600; font-size: 14px; }
+    .ai-text     { font-size: 14px; color: var(--text-muted); line-height: 1.6; margin-bottom: 14px; }
+    .ai-tags     { display: flex; gap: 6px; }
+
+    .actions-row { display: flex; align-items: center; gap: 14px; }
+
+    .helper-item {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      padding: 12px 0;
+      border-bottom: 1px solid var(--border);
+    }
+    .helper-item:last-child { border-bottom: none; padding-bottom: 0; }
+
+    .helper-info   { flex: 1; }
+    .helper-name   { font-weight: 600; font-size: 14px; margin-bottom: 3px; }
+    .helper-skills { font-size: 12px; color: var(--text-muted); }
+
+    .trust-badge {
+      background: var(--tag-bg);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 4px 12px;
+      font-size: 12px;
+      font-weight: 600;
+      white-space: nowrap;
+    }
+
+    .helpers-title {
+      font-family: Arial, Helvetica, sans-serif;
+      font-weight: 700;
+      font-size: 18px;
+      margin-bottom: 16px;
+    }
+
+    .requester-nav {
+      display: flex;
+      gap: 16px;
+      padding-top: 4px;
+    }
+
+    .requester-nav a {
+      color: var(--text-muted);
+      font-size: 14px;
+      text-decoration: none;
+      transition: color 0.15s;
+    }
+    .requester-nav a:hover { color: var(--text); }
+
+    /* Hero override for detail page chips */
+    .hero-chips { display: flex; gap: 8px; margin-bottom: 12px; }
+
+    .hero-chip {
+      display: inline-flex;
+      align-items: center;
+      padding: 4px 12px;
+      border-radius: 20px;
+      font-size: 12px;
+      font-weight: 500;
+      border: 1px solid rgba(255,255,255,0.2);
+      background: rgba(255,255,255,0.1);
+      color: rgba(255,255,255,0.7);
+    }
+
+    .hero-chip.solved {
+      background: rgba(26,122,94,0.3);
+      border-color: rgba(26,122,94,0.4);
+      color: #4eca9a;
+    }
+
+    /* ─────────────────────────
+       RESPONSIVE - TABLETS
+    ───────────────────────── */
+    @media (max-width: 1024px) {
+      .detail-layout {
+        grid-template-columns: 1fr 250px;
+        gap: 16px;
+      }
+
+      .detail-card {
+        padding: 16px;
+      }
+
+      .helpers-title {
+        font-size: 16px;
+      }
+    }
+
+    /* ─────────────────────────
+       RESPONSIVE - MOBILE
+    ───────────────────────── */
+    @media (max-width: 768px) {
+      .detail-layout {
+        grid-template-columns: 1fr;
+        gap: 16px;
+      }
+
+      .detail-left,
+      .detail-right {
+        gap: 16px;
+      }
+
+      .detail-card {
+        padding: 16px;
+      }
+
+      .detail-card-label {
+        font-size: 10px;
+        margin-bottom: 12px;
+      }
+
+      .ai-logo {
+        width: 28px;
+        height: 28px;
+        font-size: 12px;
+      }
+
+      .ai-name {
+        font-size: 13px;
+      }
+
+      .ai-text {
+        font-size: 13px;
+      }
+
+      .helper-name {
+        font-size: 13px;
+      }
+
+      .helper-skills {
+        font-size: 11px;
+      }
+
+      .trust-badge {
+        font-size: 11px;
+        padding: 3px 10px;
+      }
+
+      .helpers-title {
+        font-size: 14px;
+        margin-bottom: 12px;
+      }
+
+      .requester-nav {
+        gap: 12px;
+        flex-wrap: wrap;
+      }
+
+      .requester-nav a {
+        font-size: 13px;
+      }
+
+      .hero-chips {
+        gap: 6px;
+      }
+
+      .hero-chip {
+        font-size: 11px;
+        padding: 3px 10px;
+      }
+    }
+
+    /* ─────────────────────────
+       RESPONSIVE - SMALL MOBILE
+    ───────────────────────── */
+    @media (max-width: 480px) {
+      .detail-card {
+        padding: 12px;
+      }
+
+      .detail-card-label {
+        font-size: 9px;
+        margin-bottom: 10px;
+      }
+
+      .ai-logo {
+        width: 24px;
+        height: 24px;
+        font-size: 10px;
+      }
+
+      .ai-name {
+        font-size: 12px;
+      }
+
+      .ai-text {
+        font-size: 12px;
+        line-height: 1.5;
+      }
+
+      .helper-item {
+        padding: 10px 0;
+        gap: 10px;
+      }
+
+      .helper-name {
+        font-size: 12px;
+      }
+
+      .helper-skills {
+        font-size: 10px;
+      }
+
+      .trust-badge {
+        font-size: 10px;
+        padding: 2px 8px;
+      }
+
+      .helpers-title {
+        font-size: 13px;
+      }
+
+      .requester-nav {
+        gap: 10px;
+        font-size: 12px;
+      }
+
+      .requester-nav a {
+        font-size: 12px;
+      }
+
+      .hero-chip {
+        font-size: 10px;
+        padding: 2px 8px;
+      }
+    }
+  

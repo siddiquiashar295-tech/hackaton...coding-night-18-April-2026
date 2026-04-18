@@ -1,0 +1,110 @@
+
+    .explore-layout {
+      display: grid;
+      grid-template-columns: 280px 1fr;
+      gap: 24px;
+    }
+
+    .filter-panel {
+      background: var(--bg-card);
+      border-radius: var(--radius);
+      padding: 24px;
+      box-shadow: var(--shadow);
+      height: fit-content;
+      position: sticky;
+      top: 90px;
+    }
+
+    .filter-title {
+      font-family: Arial, Helvetica, sans-serif;
+      font-weight: 800;
+      font-size: 26px;
+      margin-bottom: 24px;
+    }
+
+    .filter-label {
+      font-size: 13px;
+      font-weight: 500;
+      color: var(--text-muted);
+      margin-bottom: 8px;
+      margin-top: 16px;
+      display: block;
+    }
+
+    .feed-list { display: flex; flex-direction: column; gap: 16px; }
+
+    /* ─────────────────────────
+       RESPONSIVE - TABLETS
+    ───────────────────────── */
+    @media (max-width: 1024px) {
+      .explore-layout {
+        grid-template-columns: 220px 1fr;
+        gap: 16px;
+      }
+
+      .filter-panel {
+        padding: 16px;
+      }
+
+      .filter-title {
+        font-size: 20px;
+        margin-bottom: 16px;
+      }
+
+      .filter-label {
+        font-size: 12px;
+      }
+    }
+
+    /* ─────────────────────────
+       RESPONSIVE - MOBILE
+    ───────────────────────── */
+    @media (max-width: 768px) {
+      .explore-layout {
+        grid-template-columns: 1fr;
+        gap: 16px;
+      }
+
+      .filter-panel {
+        position: static;
+        padding: 16px;
+        height: auto;
+      }
+
+      .filter-title {
+        font-size: 18px;
+        margin-bottom: 12px;
+      }
+
+      .filter-label {
+        font-size: 12px;
+        margin-top: 12px;
+      }
+
+      .feed-list {
+        gap: 12px;
+      }
+    }
+
+    /* ─────────────────────────
+       RESPONSIVE - SMALL MOBILE
+    ───────────────────────── */
+    @media (max-width: 480px) {
+      .filter-panel {
+        padding: 12px;
+      }
+
+      .filter-title {
+        font-size: 16px;
+        margin-bottom: 12px;
+      }
+
+      .filter-label {
+        font-size: 11px;
+      }
+
+      .feed-list {
+        gap: 10px;
+      }
+    }
+  
